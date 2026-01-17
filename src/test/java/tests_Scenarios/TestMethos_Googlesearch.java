@@ -28,7 +28,7 @@ public class TestMethos_Googlesearch {
 	@Test
 	public void serchoperation() throws InterruptedException {
 		GoogleSearch page= new GoogleSearch (driver);
-		page.searchgoogle("bhinda nu shhak");
+		page.searchgoogle(" Vagharela bhinda nu shhak");
 	
 	}
 	
