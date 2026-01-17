@@ -34,7 +34,7 @@ public class TestMethos_Googlesearch {
 	
 	@AfterTest
 	public void afterTest (){
-		driver.quit();
+		driver.close();
 	}
 	
 	
