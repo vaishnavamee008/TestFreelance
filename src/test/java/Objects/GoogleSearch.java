@@ -20,7 +20,7 @@ public class GoogleSearch {
  public void searchgoogle(String searchinput) throws InterruptedException
  {
 	 driver.findElement(searchbox).sendKeys(searchinput);
-		Thread.sleep(10000);
+		Thread.sleep(15000);
  }
 }
 
