@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-17T16:19:34 EST" name="Default suite" finished-at="2026-01-17T16:19:41 EST" duration-ms="7217">
+    <groups>
+    </groups>
+    <test started-at="2026-01-17T16:19:34 EST" name="Default test" finished-at="2026-01-17T16:19:41 EST" duration-ms="7217">
+      <class name="tests_Scenarios.TestMethos_Googlesearch">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:tests_Scenarios.TestMethos_Googlesearch@47af7f3d]" started-at="2026-01-17T16:19:34 EST" name="beforeTest" finished-at="2026-01-17T16:19:36 EST" duration-ms="1840" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="serchoperation()[pri:0, instance:tests_Scenarios.TestMethos_Googlesearch@47af7f3d]" started-at="2026-01-17T16:19:36 EST" name="serchoperation" finished-at="2026-01-17T16:19:41 EST" duration-ms="5170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- serchoperation -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:tests_Scenarios.TestMethos_Googlesearch@47af7f3d]" started-at="2026-01-17T16:19:41 EST" name="afterTest" finished-at="2026-01-17T16:19:41 EST" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- tests_Scenarios.TestMethos_Googlesearch -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
